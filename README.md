@@ -32,9 +32,8 @@ python -m http.server 8765
 
 ## Currículo
 
-```bash
-pip install -r scripts/requirements.txt
-python scripts/generate_cv.py   # gera assets/cv_eduardo_cardoso.pdf
-```
+Desde o v16 (dez/2026), o PDF sai de um HTML no repositório privado `cardoso-ix/linkedin` (`curriculo/cv-v16.html`), impresso com o Chrome headless; o comando está no topo do HTML. Copie o PDF gerado para `assets/cv_eduardo_cardoso.pdf`.
+
+`scripts/generate_cv.py` gerava o v15 e ficou desatualizado: não use para o currículo atual.
 
 Ao trocar o PDF, aumente o `?v=` dos links do currículo no `index.html`.

@@ -38,7 +38,7 @@ Tom profissional e direto, sem hype de startup. Estética graphite + oliva com c
 3. **Escaneável em 30 segundos** — hero responde perfil, stack, estudo e CTA.
 4. **Performance como prova de craft** — site estático, leve, acessível, sem bibliotecas externas.
 5. **Motion com propósito** — reveal único por GSAP, typing e uma varredura única na foto; respeitar `prefers-reduced-motion`.
-6. **Fatos verificáveis** — formação, empresas, datas e números iguais ao CV (`scripts/generate_cv.py`). Sem métrica sem fonte: se não dá para provar, não entra.
+6. **Fatos verificáveis** — formação, empresas, datas e números iguais ao CV (`curriculo/cv-v16.html` no repo privado `linkedin`). Sem métrica sem fonte: se não dá para provar, não entra.
 
 ## Accessibility & Inclusion
 
@@ -52,7 +52,7 @@ Tom profissional e direto, sem hype de startup. Estética graphite + oliva com c
 | Artefato | Fonte |
 |----------|--------|
 | Site público | `index.html` + `css/` + `js/` (contatos em `js/config.js`) |
-| Currículo PDF | `scripts/generate_cv.py` → `assets/cv_eduardo_cardoso.pdf` |
+| Currículo PDF | `linkedin/curriculo/cv-v16.html` (repo privado) → `assets/cv_eduardo_cardoso.pdf` |
 | Repos / demos | `docs/PROJETOS-GITHUB.md` (espelha GitHub público) |
 | Textos LinkedIn | `docs/LINKEDIN-PERFIL.md` (espelha CV + repos) |
 | Visual | tokens em `css/site.css` |
